@@ -1,0 +1,7 @@
+/release/
+__pycache__/
+*.py[cod]
+/studio/*.png
+/studio/*.blend*
+.DS_Store
+Thumbs.db
