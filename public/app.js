@@ -167,9 +167,9 @@ function technical(active){
   }
   svg+=ring(412,88,64,67,active===2?highlight:steel);
   svg+=line(-5,73,96,73)+line(-5,387,96,387)+line(2,73,2,387)+line(-2,78,6,68)+line(-2,392,6,382);
-  svg+='<g font-family="DM,monospace" font-size="15" fill="#ccc"><text x="-8" y="230" text-anchor="middle" transform="rotate(-90 -8 230)">Ø47</text></g></g>';
+  svg+='<g font-size="15" fill="#ccc"><text x="-8" y="230" text-anchor="middle" transform="rotate(-90 -8 230)">Ø47</text></g></g>';
   svg+=line(330,402,455,402)+line(330,402,296,351)+line(361,47,470,47)+line(361,47,316,91);
-  svg+='<g fill="#b4babf" font-family="DM,monospace" font-size="14"><text x="406" y="392">6204</text><text x="380" y="37">20×47×14</text></g>';
+  svg+='<g fill="#b4babf" font-size="14"><text x="406" y="392">6204</text><text x="380" y="37">20×47×14</text></g>';
   $('#technical').innerHTML=svg;
 }
 technical(0);

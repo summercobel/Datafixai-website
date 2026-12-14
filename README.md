@@ -36,7 +36,8 @@ python bundle.py
 - public/index.html 保存页面文案、定价表、联系信息及原有业务链接。
 - public/style.css 管理布局、字体、颜色与移动端显示。
 - public/app.js 保存三种物料示例及页面交互，public/art.js 负责首屏颗粒动效。
-- public/assets 保存本地字体、字体授权、原官网的透明 PNG 标志、浏览器图标和三张定制的金属物料渲染图。
+- 页面中的数字和英文优先使用 Arial，未安装时使用系统无衬线字体。中文按设备使用苹方、微软雅黑或思源黑体等字体。
+- public/assets 保存原官网的透明 PNG 标志、浏览器图标和三张定制的金属物料渲染图。
 - studio 目录为可选的 Blender 4.3 模型生成源文件。可在该目录使用下列命令生成透明 PNG，再按需转为同名 WebP。渲染脚本默认使用 Linux 上的 Liberation Sans 字体，在其他系统可通过环境变量 DATAFIX_FONT 指定本机字体路径。
 
 ```sh
